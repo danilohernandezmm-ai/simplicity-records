@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Simplicity Records · Vinilos, CDs y merch oficial</title>
+<meta name="description" content="Tienda oficial de Simplicity Records: vinilos, CDs y merchandising de nuestros artistas, desde Gran Canaria.">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<div class="notice">Tienda en preparación: el catálogo es de muestra y los pedidos se confirman por correo.</div>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="Simplicity Records, inicio"><b>Simplicity</b><span>Records</span></a>
+    <nav class="nav" aria-label="Principal">
+      <a href="index.html#tienda">Tienda</a>
+      <a href="index.html#sello">El sello</a>
+      <a href="envios.html">Envíos</a>
+      <a href="devoluciones.html">Devoluciones</a>
+    </nav>
+    <button class="cart-btn" aria-label="Abrir carrito">Carrito <span class="cart-count">0</span></button>
+  </div>
+</header>
+<main id="main">
+
+<section class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Sello independiente · Gran Canaria</p>
+    <h1>Música para<br>tener en las manos.</h1>
+    <p>Vinilos, CDs y merch oficial de los artistas de Simplicity Records. Ediciones cuidadas, tiradas limitadas y envío desde las islas.</p>
+    <a class="btn" href="#tienda">Ver la tienda</a>
+    <a class="btn ghost" href="#sello">Conoce el sello</a>
+  </div>
+</section>
+
+<section id="tienda">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Tienda</h2>
+      <div class="filters" role="group" aria-label="Filtrar productos">
+        <button class="filter" data-filter="todo" aria-pressed="true">Todo</button>
+        <button class="filter" data-filter="vinilo" aria-pressed="false">Vinilos</button>
+        <button class="filter" data-filter="cd" aria-pressed="false">CDs</button>
+        <button class="filter" data-filter="merch" aria-pressed="false">Merch</button>
+      </div>
+    </div>
+    <div class="grid" id="grid"><noscript><p>Activa JavaScript para ver el catálogo.</p></noscript></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap perks">
+    <div class="perk"><h3>Envío desde Canarias</h3><p>Gratis en Canarias a partir de 50 €. También enviamos a Península, Baleares y Europa.</p></div>
+    <div class="perk"><h3>14 días para devolver</h3><p>Si no te convence, tienes 14 días naturales para devolverlo. <a href="devoluciones.html">Cómo funciona</a>.</p></div>
+    <div class="perk"><h3>Embalaje para vinilo</h3><p>Cajas rígidas específicas para que tus discos lleguen planos y sin golpes.</p></div>
+    <div class="perk"><h3>Directo al artista</h3><p>Cada compra apoya directamente a los músicos del sello.</p></div>
+  </div>
+</section>
+
+<section id="sello">
+  <div class="wrap about">
+    <div>
+      <p class="eyebrow">El sello</p>
+      <h2>Simplicity Records</h2>
+    </div>
+    <div>
+      <p>Nacimos en el estudio Simplicity, en Gran Canaria, para dar a los artistas con los que grabamos una casa donde editar su música en formato físico y llevarla a quien la escucha.</p>
+      <p>¿Dudas con un pedido? Escríbenos a <a href="mailto:info@simplicityrecords.es">info@simplicityrecords.es</a>.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="logo" href="index.html"><b>Simplicity</b><span>Records</span></a>
+        <p>Sello discográfico independiente de Gran Canaria. Vinilos, CDs y merch oficial de nuestros artistas.</p>
+        <p><a href="mailto:info@simplicityrecords.es">info@simplicityrecords.es</a></p>
+      </div>
+      <div>
+        <h4>Tienda</h4>
+        <ul>
+          <li><a href="index.html#tienda">Catálogo</a></li>
+          <li><a href="envios.html">Envíos y plazos</a></li>
+          <li><a href="devoluciones.html">Devoluciones y garantía</a></li>
+          <li><a href="condiciones-venta.html">Condiciones de venta</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="aviso-legal.html">Aviso legal</a></li>
+          <li><a href="privacidad.html">Política de privacidad</a></li>
+          <li><a href="cookies.html">Política de cookies</a></li>
+          <li><button class="link-btn abrir-cookies" type="button">Configurar cookies</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year">2026</span> Simplicity Records. Todos los derechos reservados.</span>
+      <span>Las Palmas de Gran Canaria · Islas Canarias</span>
+    </div>
+  </div>
+</footer>
+
+<div class="overlay" id="overlay"></div>
+<aside class="drawer" id="drawer" aria-hidden="true" aria-label="Carrito">
+  <header><h2>Carrito</h2><button class="icon-btn" id="cerrar-carrito" aria-label="Cerrar carrito">×</button></header>
+  <div class="cart-items" id="cart-items"></div>
+  <footer>
+    <div class="totals"><span>Subtotal</span><span id="subtotal">0,00 €</span></div>
+    <p class="fine">Precios con IGIC incluido para entregas en Canarias. Gastos de envío e impuestos según destino (ver <a href="envios.html">Envíos</a>): te confirmamos el importe total antes de cobrar nada.</p>
+    <label class="check"><input type="checkbox" id="acepto"> <span>He leído y acepto las <a href="condiciones-venta.html">Condiciones de venta</a> y la <a href="privacidad.html">Política de privacidad</a>.</span></label>
+    <button class="btn block" id="checkout" disabled>Enviar pedido por correo</button>
+    <p class="fine">Se abrirá tu correo con el pedido listo. Te responderemos con el total final y las opciones de pago.</p>
+  </footer>
+</aside>
+
+<div class="cookie-banner" id="cookie-banner" role="dialog" aria-labelledby="ck-title" aria-live="polite">
+  <h2 id="ck-title">Cookies</h2>
+  <p>Usamos almacenamiento técnico imprescindible para que funcione el carrito. Con tu permiso podríamos usar cookies de analítica y de marketing para mejorar la tienda. Puedes aceptar, rechazar o elegir. Más información en la <a href="cookies.html">Política de cookies</a>.</p>
+  <div class="cookie-actions">
+    <button class="btn" id="ck-aceptar">Aceptar todas</button>
+    <button class="btn" id="ck-rechazar">Rechazar todas</button>
+    <button class="btn ghost" id="ck-config">Configurar</button>
+  </div>
+  <div class="cookie-prefs" id="cookie-prefs">
+    <label class="check"><input type="checkbox" checked disabled> <span><b>Técnicas</b> (siempre activas): carrito y recordar tu elección de cookies.</span></label>
+    <label class="check"><input type="checkbox" id="ck-analitica"> <span><b>Analíticas</b>: medir visitas de forma agregada.</span></label>
+    <label class="check"><input type="checkbox" id="ck-marketing"> <span><b>Marketing</b>: medir campañas en redes sociales.</span></label>
+    <div><button class="btn ghost" id="ck-guardar">Guardar mi elección</button></div>
+  </div>
+</div>
+<div class="toast" id="toast" role="status"></div>
+</body>
+</html>
